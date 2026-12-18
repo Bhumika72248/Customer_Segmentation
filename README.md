@@ -4,7 +4,7 @@ A comprehensive Streamlit dashboard for customer segmentation using RFM (Recency
 
 ## 🚀 Live Demo
 
-**[Open the Live Dashboard →](https://customer-segmentation-bhumika.streamlit.app/)**
+**[Open the Live Dashboard →](https://bhumika72248-customer-segmentation-appstreamlit-app-kwytlu.streamlit.app/)**
 
 ## Features
 
@@ -91,7 +91,7 @@ Uses the [UCI Online Retail dataset](https://archive.ics.uci.edu/ml/datasets/onl
 
 Deployed on **Streamlit Cloud**:
 ```
-https://customer-segmentation-bhumika.streamlit.app/
+https://bhumika72248-customer-segmentation-appstreamlit-app-kwytlu.streamlit.app/
 ```
 
 ### Deploy Your Own
